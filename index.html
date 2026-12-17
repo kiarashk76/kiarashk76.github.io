@@ -29,34 +29,6 @@ permalink: /
 </section>
 {%- endif %}
 
-<section class="section">
-  <div class="section-head">
-    <h2>Selected publications</h2>
-    <a class="more" href="{{ '/publications/' | relative_url }}">All publications {% include icon.html name="arrow" %}</a>
-  </div>
-  <div class="pubs">
-    {%- for p in site.data.publications.papers %}{% if p.selected %}{% include pub.html pub=p %}{% endif %}{% endfor %}
-  </div>
-</section>
-
-<section class="section">
-  <div class="section-head"><h2>Elsewhere on this site</h2></div>
-  <div class="tiles">
-    <a class="tile" href="{{ '/projects/' | relative_url }}">
-      <span class="tile-title">Projects</span>
-      <span class="tile-text">Research from my PhD, Huawei, MSc and BSc.</span>
-    </a>
-    <a class="tile" href="{{ '/ideas/' | relative_url }}">
-      <span class="tile-title">{% include icon.html name="bulb" %}Ideas</span>
-      <span class="tile-text">Research directions I'm thinking about. Happy to talk about any of them.</span>
-    </a>
-    <a class="tile" href="{{ '/blog/' | relative_url }}">
-      <span class="tile-title">{% include icon.html name="pen" %}Blog</span>
-      <span class="tile-text">Notes on RL, planning and research.</span>
-    </a>
-  </div>
-</section>
-
 {%- if h.outside_research %}
 <section class="section">
   <div class="section-head"><h2>Outside research</h2></div>

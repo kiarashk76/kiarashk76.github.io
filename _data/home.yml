@@ -32,9 +32,7 @@ news:
     text: Our study of OOD generalization in programmatic RL accepted at **ICML 2026**.
   - date: "Nov 2025"
     text: We received confirmation that ScoreNet was accepted at **WACV 2026**.
-  - date: "2024"
+  - date: "Sep 2024"
     text: Started my PhD at the University of Alberta with Levi Lelis, and received the department's Recruitment Award.
   - date: "Dec 2023"
     text: UA-MCTS, from my MSc thesis, was accepted at **AAAI 2024**.
-
-# Papers marked "selected: true" in publications.yml appear on the home page.

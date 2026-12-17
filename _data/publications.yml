@@ -3,7 +3,6 @@
 #  To add a paper, copy one block under "papers:" (newest first).
 #   - authors: put "*" after a name for equal contribution
 #   - type: conference | journal | preprint
-#   - selected: true  → also shown on the home page
 #   - links: any number of { name: ..., url: ... }
 # ─────────────────────────────────────────────────────────────
 intro: The full list is on Google Scholar. * marks equal contribution.
@@ -16,7 +15,6 @@ papers:
     venue: ICLR
     venue_full: International Conference on Learning Representations
     year: 2027
-    selected: true
     tldr: We use natural language to guide the search for policies written as computer programs.
     links:
       - { name: OpenReview, url: "https://openreview.net/forum?id=wJiybghpGY" }
@@ -28,7 +26,6 @@ papers:
     venue: NeurIPS
     venue_full: Advances in Neural Information Processing Systems
     year: 2026
-    selected: true
     tldr: Didec, a neural option-discovery method based on policy masking.
     links:
       - { name: Paper, url: "https://openreview.net/pdf?id=d3ZwoIVzhT" }
@@ -40,7 +37,6 @@ papers:
     venue: ICML
     venue_full: International Conference on Machine Learning
     year: 2026
-    selected: true
     tldr: Re-evaluates prior claims that programmatic policies generalize better than neural policies on out-of-distribution tasks.
     links:
       - { name: Paper, url: "https://openreview.net/pdf?id=nLc5wTYX1p" }
@@ -62,7 +58,6 @@ papers:
     venue: AAAI
     venue_full: AAAI Conference on Artificial Intelligence
     year: 2024
-    selected: true
     tldr: UA-MCTS adapts Monte Carlo Tree Search to inaccurate transition models. Based on my MSc thesis.
     links:
       - { name: Paper, url: "https://ojs.aaai.org/index.php/AAAI/article/view/29994" }
