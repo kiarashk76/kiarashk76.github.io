@@ -28,7 +28,10 @@ experience:
   - when: 2024 – present
     title: PhD Research Assistant
     where: University of Alberta
-    details: Option discovery with Didec (NeurIPS 2026), and OOD generalization of programmatic vs. neural policies (ICML 2026).
+    details: >-
+      [Natural language for programmatic policy search](/publications/#C7) (ICLR 2027),
+      option discovery with Didec (NeurIPS 2026), and out-of-distribution generalization
+      of programmatic and neural policies (ICML 2026).
   - when: 2022 – 2024
     title: Support Researcher
     where: Huawei, Edmonton

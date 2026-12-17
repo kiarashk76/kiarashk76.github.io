@@ -24,6 +24,8 @@ interests:
 
 # Newest first. The home page shows the first 6.
 news:
+  - date: "Dec 2026"
+    text: 'Our paper [Think in Language, Act in Code](/publications/#C7) was accepted at **ICLR 2027**.'
   - date: "2026"
     text: Didec (option discovery by decomposing neural policies) accepted at **NeurIPS 2026**.
   - date: "2026"

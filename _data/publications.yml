@@ -9,6 +9,18 @@
 intro: The full list is on Google Scholar. * marks equal contribution.
 
 papers:
+  - id: C7
+    type: conference
+    title: "Think in Language, Act in Code: Searching Programmatic Policies via Natural Language"
+    authors: [Hamid Reza Dehbashi, Kiarash Aghakasiri, Elia Piccoli, Michael Bradley Johanson, Levi Lelis]
+    venue: ICLR
+    venue_full: International Conference on Learning Representations
+    year: 2027
+    selected: true
+    tldr: We use natural language to guide the search for policies written as computer programs.
+    links:
+      - { name: OpenReview, url: "https://openreview.net/forum?id=wJiybghpGY" }
+
   - id: C6
     type: conference
     title: Learning Reusable Options by Decomposing Neural Policies

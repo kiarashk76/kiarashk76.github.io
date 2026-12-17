@@ -10,6 +10,14 @@ groups:
   - name: PhD research
     subtitle: University of Alberta, with Levi Lelis
     projects:
+      - title: Think in Language, Act in Code
+        period: "2026"
+        where: University of Alberta
+        summary: >-
+          We studied how natural-language descriptions can guide the search for programs
+          that tell an agent which action to take.
+        tags: [Programmatic RL, Natural language]
+        pub: C7
       - title: "Didec: options from decomposed neural policies"
         period: 2024 – 2026
         where: University of Alberta
